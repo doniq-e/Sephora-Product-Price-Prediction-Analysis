@@ -72,10 +72,17 @@ These features were dropped due to irrelevance, high cardinality, or possible da
 ### ***Exploratory Data Analysis***
 
 The target ('price') has a right skewed distribution, which was taken into consideration throughout creating this project.
+
+
 ![alt text](image.png)
+
+
 ![alt text](image-1.png)
 
+
 There were not any significant correlations between the numerical features and target.
+
+
 ![alt text](image-2.png)
 
 
