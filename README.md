@@ -1,8 +1,6 @@
-# **An Overview of Sephora Product Prices**
+# **Sephora Product Price Prediction Model**
 #### *Created by: Donique South*
-An analysis of the prices, categories, and other details of Sephora's products.
 
-## Sephora Product Price Prediction Model
 
 *Can the price of a cosmetic product be predicted given features such as the brand, category, and ingredients?* 
 
@@ -126,13 +124,6 @@ Linear Regression, K Nearest Neighbours, Random Forest, Ridge Regression, Suppor
 - Predict the log price
 - Try different models
 - Try SHAP feature analysis
-
----
-
-## Sephora Product Price Analysis Dashboard
-
-Created a Power BI Dashboard analyzing the prices, categories, and other details of Sephora's products.
-
 
 
 
